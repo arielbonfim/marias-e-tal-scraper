@@ -1,13 +1,13 @@
 {
   "317002-bermuda-maria-sol": {
     "id": "317002-bermuda-maria-sol",
-    "title": "317002 - Bermuda Maria Sol",
-    "description": "Bermuda com bordado na lateral.",
+    "title": null,
+    "description": "Marias & Tal",
     "availability": "in stock",
     "condition": "new",
-    "price": "228.00 BRL",
+    "price": "",
     "link": "https://mariasetal.com/317002-bermuda-maria-sol",
-    "image_link": "https://cdn.zyrosite.com/cdn-ecommerce/store_01KN06ASZGYJV6M41ASZJ5XQ08/assets/92211685-6b75-4af5-9a73-cd6d20e1de40.jpg",
+    "image_link": null,
     "brand": "Marias & Tal",
     "inventory": 1
   },
@@ -241,15 +241,15 @@
   },
   "317043-vestido-isabella-": {
     "id": "317043-vestido-isabella-",
-    "title": "317056 - Vestido Isabella",
-    "description": "Composição: 100% algodão. Vestido longo em algodão com bordados flores e rendas.",
-    "availability": "out of stock",
+    "title": null,
+    "description": "Marias & Tal",
+    "availability": "in stock",
     "condition": "new",
-    "price": "447.00 BRL",
+    "price": "",
     "link": "https://mariasetal.com/317043-vestido-isabella-",
-    "image_link": "https://cdn.zyrosite.com/cdn-ecommerce/store_01KN06ASZGYJV6M41ASZJ5XQ08/assets/bd16ee12-0036-446b-af2b-ac5e1eda1933.png",
+    "image_link": null,
     "brand": "Marias & Tal",
-    "inventory": 0
+    "inventory": 1
   },
   "317044-calca-maria-patricia": {
     "id": "317044-calca-maria-patricia",
@@ -649,15 +649,15 @@
   },
   "317187-top-maria-rafaela": {
     "id": "317187-top-maria-rafaela",
-    "title": "317187 - Top Maria Rafaela",
-    "description": "Composição: 100% algodão. Top Em Algodão Acetinado Todo Bordado Em Linha De Algodão.",
-    "availability": "out of stock",
+    "title": null,
+    "description": "Marias & Tal",
+    "availability": "in stock",
     "condition": "new",
-    "price": "93.00 BRL",
+    "price": "",
     "link": "https://mariasetal.com/317187-top-maria-rafaela",
-    "image_link": "https://cdn.zyrosite.com/cdn-ecommerce/store_01KN06ASZGYJV6M41ASZJ5XQ08/assets/6352d73e-32e0-4fa5-94d5-d66d40b44951.png",
+    "image_link": null,
     "brand": "Marias & Tal",
-    "inventory": 0
+    "inventory": 1
   },
   "317187-top-maria-rafaela-": {
     "id": "317187-top-maria-rafaela-",
