@@ -495,13 +495,13 @@
     "id": "317106-bata-maria-elisa-",
     "title": null,
     "description": "Marias & Tal",
-    "availability": "out of stock",
+    "availability": "in stock",
     "condition": "new",
     "price": "",
     "link": "https://mariasetal.com/317106-bata-maria-elisa-",
     "image_link": null,
     "brand": "Marias & Tal",
-    "inventory": 0
+    "inventory": 1
   },
   "317110-maria-evita-": {
     "id": "317110-maria-evita-",
